@@ -630,19 +630,17 @@ C_DIM=$'\033[2m'
 C_GREEN=$'\033[1;32m'
 
 show_banner() {
+    printf '\033]0;AuroraToolkit · SARGAVERSE\007'
     clear
-    echo "${C_BLUE}┌─────────────────────────────────────────────────┐${C_RESET}"
-    echo "${C_BLUE}│${C_RESET}  ${C_CYAN}███████╗ █████╗ ██████╗  ██████╗  █████╗${C_RESET}"
-    echo "${C_BLUE}│${C_RESET}  ${C_CYAN}██╔════╝██╔══██╗██╔══██╗██╔════╝ ██╔══██╗${C_RESET}"
-    echo "${C_BLUE}│${C_RESET}  ${C_CYAN}███████╗███████║██████╔╝██║  ███╗███████║${C_RESET}"
-    echo "${C_BLUE}│${C_RESET}  ${C_CYAN}╚════██║██╔══██║██╔══██╗██║   ██║██╔══██║${C_RESET}"
-    echo "${C_BLUE}│${C_RESET}  ${C_CYAN}███████║██║  ██║██║  ██║╚██████╔╝██║  ██║${C_RESET}"
-    echo "${C_BLUE}│${C_RESET}  ${C_CYAN}╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝${C_RESET}"
-    printf "${C_BLUE}│${C_RESET}  ${C_DIM}%-47s${C_RESET}
-" "AURORATOOLKIT · macOS"
-    printf "${C_BLUE}│${C_RESET}  ${C_DIM}%-47s${C_RESET}
+    echo "${C_BLUE}┌───────────────────────────────────────────────────┐${C_RESET}"
+    echo "${C_BLUE}│${C_RESET}  ${C_CYAN}█▀█ █ █ █▀█ █▀█ █▀█ █▀█ ▀█▀ █▀█ █▀█ █   █ █ █ ▀█▀${C_RESET}"
+    echo "${C_BLUE}│${C_RESET}  ${C_CYAN}█▀█ █ █ █▀▄ █ █ █▀▄ █▀█  █  █ █ █ █ █   █▀▄ █  █${C_RESET}"
+    echo "${C_BLUE}│${C_RESET}  ${C_CYAN}▀ ▀ ▀▀▀ ▀ ▀ ▀▀▀ ▀ ▀ ▀ ▀  ▀  ▀▀▀ ▀▀▀ ▀▀▀ ▀ ▀ ▀  ▀${C_RESET}"
+    printf "${C_BLUE}│${C_RESET}  ${C_DIM}%-49s${C_RESET}
+" "SARGAVERSE · macOS"
+    printf "${C_BLUE}│${C_RESET}  ${C_DIM}%-49s${C_RESET}
 " "$(sw_vers -productName) $(sw_vers -productVersion) · $(uname -m)"
-    echo "${C_BLUE}└─────────────────────────────────────────────────┘${C_RESET}"
+    echo "${C_BLUE}└───────────────────────────────────────────────────┘${C_RESET}"
     echo
 }
 
